@@ -179,7 +179,7 @@ To use any of these rights, contact us at the address below. We will reply withi
 
 ### Account deletion
 
-You can delete your account in any of the Apps by choosing **Delete Account** in the menu, or by emailing us. This deletes your account for all five Apps, including your name, email address, credits and generation history. Unused credits are lost.
+You can delete your account in any of the Apps by opening the buy credits window while signed in and choosing **Delete Account**, or by emailing us. This deletes your account for all five Apps, including your name, email address, credits and generation history. Unused credits are lost.
 
 After deletion we keep:
 
