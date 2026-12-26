@@ -190,7 +190,7 @@ After deletion we keep:
 - **Free credit records**: a scrambled (hashed) form of your sign-in details and device identifier, and your old user ID, so that free credits cannot be claimed again
 - **Ban records**, if the account or device was banned
 
-If a video cannot be deleted straight away, we keep its web address, without your name or user ID, until it has been deleted. A video still being made when you delete your account is covered by the 7-day instruction above. Copies saved on your device are not affected.
+If a video cannot be deleted straight away, we keep its web address, without your name or user ID, until it has been deleted. A video still being made when you delete your account may not be deleted automatically, so please wait for it to finish first, or contact us. Copies saved on your device are not affected.
 
 ## United Kingdom and European Economic Area
 
