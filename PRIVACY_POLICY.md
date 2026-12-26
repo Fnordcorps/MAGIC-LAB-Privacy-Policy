@@ -21,7 +21,7 @@ The Apps share one account system and one credit balance, so one policy covers t
 - We send the photo you choose to an AI service to make your video
 - We need a Google or Apple sign-in, so we receive your name and email address
 - We do not sell your personal information, show ads in the Apps, or train AI models on your photos or videos
-- Your videos are not deleted automatically. You can ask us to delete them
+- We tell our video provider to delete new videos after 7 days. Deleting your account deletes your videos too
 - You can delete your account inside each App
 
 ## Information We Collect
@@ -52,8 +52,10 @@ If a photo shows a person, please make sure you are allowed to use it.
 ### Videos
 
 - Finished videos are stored by fal.ai at a long web address that is hard to guess. Anyone who has that address can open the video
-- We keep the address in your generation history. **Videos are not deleted automatically.** They stay online until they are deleted
-- The App saves a copy of the video on your device, and you control that copy
+- We keep the address in your generation history
+- **For videos made after 26 December 2026, we instruct fal.ai to delete them after 7 days**
+- Videos made on or before that date stay online until you delete your account or ask us to delete them
+- The App saves a copy of the video on your device. You control that copy, and we cannot delete it
 - Our authorised administrators can view generated videos to provide support, check quality and prevent abuse
 
 ### Generation history and credits
@@ -121,7 +123,8 @@ Our database is in the European Union. Our servers run in the United States, and
 | **Account, credits and generation history** | Until you delete your account |
 | **Photos** | Not kept by us after processing. Up to 90 days in fal.ai's request records |
 | **Super-Magic photos at Anthropic** | Normally up to 30 days |
-| **Videos** | Until they are deleted. Contact us to have yours deleted |
+| **Videos made after 26 December 2026** | fal.ai is instructed to delete them after 7 days. Deleted sooner if you delete your account |
+| **Videos made on or before 26 December 2026** | Until you delete your account or ask us to delete them |
 | **Purchase records** | Kept after account deletion, for fraud prevention and financial records |
 | **Free credit records** | Kept after account deletion (see Account deletion) |
 | **Analytics** | Up to 14 months for data about individual users and events |
@@ -179,7 +182,7 @@ To use any of these rights, contact us at the address below. We will reply withi
 
 ### Account deletion
 
-You can delete your account in any of the Apps by opening the buy credits window while signed in and choosing **Delete Account**, or by emailing us. This deletes your account for all five Apps, including your name, email address, credits and generation history. Unused credits are lost.
+You can delete your account in any of the Apps by opening the buy credits window while signed in and choosing **Delete Account**, or by emailing us. This deletes your account for all five Apps, including your name, email address, credits and generation history. It also deletes your videos from fal.ai. Unused credits are lost.
 
 After deletion we keep:
 
@@ -187,7 +190,7 @@ After deletion we keep:
 - **Free credit records**: a scrambled (hashed) form of your sign-in details and device identifier, and your old user ID, so that free credits cannot be claimed again
 - **Ban records**, if the account or device was banned
 
-**Deleting your account does not delete videos stored by fal.ai.** It also removes our record of where they are. If you want your videos deleted too, email us **before** you delete your account and we will delete them for you.
+If a video cannot be deleted straight away, we keep its web address, without your name or user ID, until it has been deleted. A video still being made when you delete your account is covered by the 7-day instruction above. Copies saved on your device are not affected.
 
 ## United Kingdom and European Economic Area
 
