@@ -1,6 +1,6 @@
 # Privacy Policy for Spectacular Apps
 
-**Last Updated: 17/02/2026**
+**Last Updated: 26/12/2026**
 
 **Developer: Spectacular Ocular / Damage Inc Ltd**
 
@@ -70,11 +70,31 @@ We do **not**:
 
 ## Children's Privacy
 
-Magic Lab is designed for users aged 13 and above. We do not knowingly collect personal information from children under 13 years of age.
+This section applies to all of our apps: Magic Lab, Dex Lab, Magic Memories, Fine Art Lab and Battle Toys (also called Magic Toys).
 
-- Users under 13 must have parental consent and supervision
-- If you believe a child under 13 has provided us with personal information, please contact us and we will promptly delete it
-- Parents/guardians are responsible for supervising all content created by minors using the App
+**Our apps are for ages 13 and over.** Children under 13 may not use them, even with a parent's permission. We do not knowingly collect personal information from children under 13.
+
+### Age check
+
+In places where the law requires it, our apps ask Apple or Google for the user's age range when the app opens. This works as follows:
+
+- The age range comes from the user's Apple or Google account, or from what they or their parent have told Apple or Google. We receive an age range, not a date of birth
+- Apple or Google may ask the user, or their parent, for permission before sharing it
+- We use the age range only to apply the age rules described here. We do not use it for advertising, sell it, or send it to our servers
+- If the age range is under 13, the app is blocked. If it is 13 to 17, advertising measurement and app analytics are turned off
+- In both of those cases, the app saves a note of the result on the device so the rule still applies next time. The note does not contain the user's age. It is removed if a later check shows it no longer applies, or when the app is deleted
+
+If no age range is available, the app works as normal and the 13 and over rule still applies.
+
+### Users aged 13 to 17
+
+Users under 18 should review this policy with a parent or guardian before using our apps.
+
+### Parents and guardians
+
+If you believe a child under 13 has used one of our apps or given us personal information, please contact us using the details at the end of this policy. We will promptly delete the information.
+
+If an app is blocked because the age is wrong, check the age on the Apple or Google account, then tap "Check again" in the app.
 
 ## Data Security
 
