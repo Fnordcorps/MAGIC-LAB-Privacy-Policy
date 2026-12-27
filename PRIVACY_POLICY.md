@@ -1,6 +1,6 @@
 # Privacy Policy for the Magic Lab Family of Apps
 
-**Last Updated: 26/12/2026**
+**Last Updated: 27/12/2026**
 
 **Developer: Spectacular Ocular / Damage Inc Ltd**
 
@@ -189,6 +189,7 @@ After deletion we keep:
 - **Purchase records**, linked to your old user ID but not to your name or email address
 - **Free credit records**: a scrambled (hashed) form of your sign-in details and device identifier, and your old user ID, so that free credits cannot be claimed again
 - **Ban records**, if the account or device was banned
+- **Anonymous video totals**: for each video, which App it was made in, its length, quality and credit cost, whether it was free, whether it worked, and the hour it was requested. These do not include your user ID, photo, video or animation choice. We use them to track our costs
 
 If a video cannot be deleted straight away, we keep its web address, without your name or user ID, until it has been deleted. A video still being made when you delete your account may not be deleted automatically, so please wait for it to finish first, or contact us. Copies saved on your device are not affected.
 
